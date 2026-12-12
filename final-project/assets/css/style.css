@@ -817,8 +817,6 @@ a {
         height: 260px;
     }
 
-    /* PROGRAMS */
-
     .programs-container {
         grid-template-columns: 1fr;
     }
@@ -843,7 +841,6 @@ a {
         height: 280px;
     }
 
-    /* SCHEDULE */
 
     .schedule {
         padding: 60px 6%;
@@ -860,8 +857,6 @@ a {
     .schedule-card-intro {
         min-height: auto;
     }
-
-    /* CONTACT */
 
     .contact-container {
         grid-template-columns: 1fr;
